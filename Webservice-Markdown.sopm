@@ -70,6 +70,17 @@
         ((enjoy))&lt;br/&gt;
         &lt;br/&gt;
     </IntroInstall>
+    <IntroInstall Lang="de" Title="Installationsinformation" Type="post">
+        &lt;br/&gt;
+        &lt;strong&gt;HINWEIS&lt;/strong&gt;
+        &lt;br/&gt;
+        &lt;br/&gt;
+        Das Paket überschreibt die Ticket-Invoker und Ticket-Operationen des Generic Interface über das Custom-Verzeichnis.
+        Bitte prüfen Sie, dass kein anderes installiertes Paket dieselben Dateien mitbringt.&lt;br/&gt;
+        &lt;br/&gt;
+        ((enjoy))&lt;br/&gt;
+        &lt;br/&gt;
+    </IntroInstall>
     <IntroInstall Lang="hu" Title="Install Information" Type="post">
         &lt;br/&gt;
         &lt;strong&gt;MEGJEGYZÉS&lt;/strong&gt;
