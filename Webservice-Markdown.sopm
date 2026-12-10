@@ -2,7 +2,7 @@
 <otobo_package version="1.1">
     <Name>Webservice-Markdown</Name>
     <Version>11.1.0.1</Version>
-    <Framework>11.1.2</Framework>
+    <Framework Minimum="11.1.2">11.1.x</Framework>
     <Vendor>Rother OSS GmbH</Vendor>
     <URL>https://otobo.io/</URL>
     <License>GNU GENERAL PUBLIC LICENSE Version 3, 29 June 2007</License>
