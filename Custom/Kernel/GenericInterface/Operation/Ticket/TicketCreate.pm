@@ -4,7 +4,7 @@
 # Copyright (C) 2001-2020 OTRS AG, https://otrs.com/
 # Copyright (C) 2019-2026 Rother OSS GmbH, https://otobo.io/
 # --
-# $origin: otobo - 4c478b8146d5c3d4c73c7eb572964086a1222458 - Kernel/GenericInterface/Operation/Ticket/TicketCreate.pm
+# $origin: otobo - a49b9bd8621990fac2bce7854ac9587dc1fb963d - Kernel/GenericInterface/Operation/Ticket/TicketCreate.pm
 # --
 # This program is free software: you can redistribute it and/or modify it under
 # the terms of the GNU General Public License as published by the Free Software
@@ -1415,8 +1415,11 @@ sub _TicketCreate {
 
     # use data from customer user (if customer user is in database)
     elsif ( IsHashRefWithData( \%CustomerUserData ) ) {
-        $ArticleFrom = '"' . $CustomerUserData{UserFullname} . '"'
-            . ' <' . $CustomerUserData{UserEmail} . '>';
+        $ArticleFrom = $Kernel::OM->Get('Kernel::System::EmailAddress')->Format(
+            Phrase               => $CustomerUserData{UserFullname},
+            Address              => $CustomerUserData{UserEmail},
+            AcceptInvalidAddress => 1,
+        );
     }
 
     # otherwise use customer user as sent from the request (it should be an email)

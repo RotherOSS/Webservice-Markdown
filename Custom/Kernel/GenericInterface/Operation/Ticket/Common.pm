@@ -4,7 +4,7 @@
 # Copyright (C) 2001-2020 OTRS AG, https://otrs.com/
 # Copyright (C) 2019-2026 Rother OSS GmbH, https://otobo.io/
 # --
-# $origin: otobo - 4c478b8146d5c3d4c73c7eb572964086a1222458 - Kernel/GenericInterface/Operation/Ticket/Common.pm
+# $origin: otobo - 69d04d1561d32ae3be2a5d3226029b45c9564e1a - Kernel/GenericInterface/Operation/Ticket/Common.pm
 # --
 # This program is free software: you can redistribute it and/or modify it under
 # the terms of the GNU General Public License as published by the Free Software
